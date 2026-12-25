@@ -1,0 +1,26 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Revise my draft using our discussion. Keep the writer\u2019s voice and return only the finished text.",
+      "Why is this passage here? Trace it to our conversation and explain what the wording does. Leave the draft unchanged.",
+      "Combine my drafts into one piece. Preserve the evidence and avoid copying any complete body paragraph."
+    ],
+    "developerName": "daxelops",
+    "displayName": "no-AI",
+    "logo": "./assets/icon.png",
+    "longDescription": "Ask why a sentence or paragraph appears in a draft, where it came from and what a reader might infer. Or ask for an edit and no-AI will first review the available conversation, corrections and drafts. It can recast one sentence or combine entire versions while preserving the writer\u2019s meaning and the limits of the evidence.",
+    "shortDescription": "Edit in context"
+  },
+  "name": "no-ai",
+  "version": "2.1.0",
+  "description": "Trace a passage back to the conversation and revise writing within the writer\u2019s evidence, voice and intent.",
+  "author": {
+    "name": "daxelops",
+    "email": "daxelops@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

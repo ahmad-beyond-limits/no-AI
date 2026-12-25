@@ -1,0 +1,4 @@
+interface:
+  display_name: Edit in context
+  short_description: Revise from the conversation and approved sources
+  default_prompt: Revise my draft using our discussion. Keep the writer’s voice and return only the finished text.

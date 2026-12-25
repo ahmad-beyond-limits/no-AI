@@ -1,0 +1,4 @@
+interface:
+  display_name: Understand the writing
+  short_description: Trace the purpose and sources of a passage
+  default_prompt: Why is this passage here? Trace it to our conversation and explain what the wording does. Leave the draft unchanged.

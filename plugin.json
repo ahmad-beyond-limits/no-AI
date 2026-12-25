@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "daxelops@gmail.com",
+    "name": "daxelops"
+  },
+  "description": "Trace a passage back to the conversation and revise writing within the writer’s evidence, voice and intent.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Revise my draft using our discussion. Keep the writer’s voice and return only the finished text.",
+          "Why is this passage here? Trace it to our conversation and explain what the wording does. Leave the draft unchanged.",
+          "Combine my drafts into one piece. Preserve the evidence and avoid copying any complete body paragraph."
+        ],
+        "developerName": "daxelops",
+        "displayName": "no-AI",
+        "logo": "./assets/icon.png",
+        "longDescription": "Ask why a sentence or paragraph appears in a draft, where it came from and what a reader might infer. Or ask for an edit and no-AI will first review the available conversation, corrections and drafts. It can recast one sentence or combine entire versions while preserving the writer’s meaning and the limits of the evidence.",
+        "shortDescription": "Edit in context"
+      }
+    }
+  },
+  "name": "no-ai",
+  "version": "2.1.0"
+}
