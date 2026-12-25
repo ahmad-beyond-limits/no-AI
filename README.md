@@ -4,6 +4,14 @@ no-AI is a ChatGPT skills plugin for understanding and editing writing in the co
 
 The plugin package is at the repository root. Its manifest is [`plugin.json`](plugin.json); its two skills are in [`skills/`](skills/). The GitHub marketplace catalog is [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json).
 
+## Give this repository to Plugin Creator
+
+Paste this into a ChatGPT conversation with **@plugin-creator**:
+
+> Create a personal ChatGPT plugin from https://github.com/ahmad-beyond-limits/no-AI.git. Read the repository files. It is already a complete plugin: use the root `plugin.json`, `.codex-plugin/plugin.json`, `skills/`, and `assets/` exactly as supplied. Package those files and guide me through installing the resulting plugin. Do not rewrite the skill instructions, scripts, references, metadata, or icon. If you cannot access the repository, tell me to attach its ZIP rather than recreating the files from the README.
+
+Plugin Creator needs access to the repository contents. If it cannot open GitHub in that conversation, download the repository ZIP and attach it with the same instruction. Ask it to show the packaged file list before installation so you can check that both skills and their supporting files are present.
+
 ## Install in ChatGPT
 
 If you manage a ChatGPT workspace, open **Admin Console → Plugins → Add → Import marketplace**. Enter `https://github.com/ahmad-beyond-limits/no-AI` as the source, leave **Path** empty, and import. Review the imported plugin's installation policy so workspace members can install it. GitHub marketplace sync can then pick up later repository updates.
